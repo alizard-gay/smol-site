@@ -6,10 +6,10 @@
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
         <meta name="viewport" content="width=device-width, initial-scale=1.0" >
         <meta name="color-scheme" content="light dark">
+        <link rel="stylesheet" href="assets/css/base.css">
     </head>
-    <body>
-        <h1>Welcome to my site!</h1>
-        <h2>Site currently wip...</h2>
-        <p>This is a <a href="https://smolweb.org">smol</a> version of <a href="https://alizard.gay">my site!</a></p>
+    <body>   
+        {% include "partials/header.html" %}
+        {{ content | safe }}
     </body>
 </html>
